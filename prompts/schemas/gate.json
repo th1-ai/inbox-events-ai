@@ -1,0 +1,13 @@
+{
+  "type": "object",
+  "required": ["is_mine", "intent", "confidence", "needs_person", "reasons"],
+  "properties": {
+    "is_mine": {"type": "boolean"},
+    "intent": {"type": "string",
+               "enum": ["event_wedding", "event_meeting", "event_other", "quote_reply",
+                        "thread_reply", "other"]},
+    "confidence": {"type": "number", "minimum": 0, "maximum": 1},
+    "needs_person": {"type": "boolean"},
+    "reasons": {"type": "array", "items": {"type": "string"}}
+  }
+}

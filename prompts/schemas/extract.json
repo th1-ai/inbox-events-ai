@@ -1,0 +1,30 @@
+{
+  "type": "object",
+  "required": ["event_type", "date", "month", "weekday", "days", "guests", "layout", "space_count",
+               "spaces_wanted", "menus", "extras", "rooms_needed", "budget", "questions",
+               "discount_request", "wants_to_proceed", "change_request", "language", "confidence"],
+  "properties": {
+    "event_type": {"type": "string", "enum": ["wedding", "meeting", "conference", "private", "none"]},
+    "date": {"type": "string"},
+    "month": {"type": "string"},
+    "weekday": {"type": "string"},
+    "days": {"type": "integer", "minimum": 1},
+    "guests": {"type": "integer", "minimum": 0},
+    "layout": {"type": "string",
+               "enum": ["", "theater", "classroom", "banquet", "cocktail", "boardroom", "ushape"]},
+    "space_count": {"type": "integer", "minimum": 1},
+    "spaces_wanted": {"type": "array", "items": {"type": "string"}},
+    "menus": {"type": "object",
+              "properties": {"ceremony": {"type": "string"}, "dinner": {"type": "string"},
+                             "day_delegate": {"type": "string"}, "drinks": {"type": "string"}}},
+    "extras": {"type": "array", "items": {"type": "string"}},
+    "rooms_needed": {"type": "integer", "minimum": 0},
+    "budget": {"type": "number", "minimum": 0},
+    "questions": {"type": "array", "items": {"type": "string"}},
+    "discount_request": {"type": "boolean"},
+    "wants_to_proceed": {"type": "boolean"},
+    "change_request": {"type": "boolean"},
+    "language": {"type": "string"},
+    "confidence": {"type": "number", "minimum": 0, "maximum": 1}
+  }
+}

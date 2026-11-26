@@ -1,0 +1,29 @@
+{
+  "event_type": "private",
+  "date": "2027-10-16",
+  "month": "",
+  "weekday": "",
+  "days": 1,
+  "guests": 300,
+  "layout": "banquet",
+  "space_count": 1,
+  "spaces_wanted": [],
+  "menus": {
+    "ceremony": "",
+    "dinner": "",
+    "day_delegate": "",
+    "drinks": ""
+  },
+  "extras": [
+    "stage",
+    "sound"
+  ],
+  "rooms_needed": 0,
+  "budget": 0,
+  "questions": [],
+  "discount_request": false,
+  "wants_to_proceed": false,
+  "change_request": false,
+  "language": "en",
+  "confidence": 0.9
+}

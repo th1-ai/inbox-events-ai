@@ -1,0 +1,9 @@
+# Times your team can show the spaces. The agent offers the next free ones,
+# at least 2 days after today. It never writes to a calendar.
+slots:
+  - weekday: tuesday
+    times: ["10:00", "14:00"]
+  - weekday: thursday
+    times: ["11:00", "15:00"]
+# Slots already taken, as "YYYY-MM-DD HH:MM". Add them by hand or from your calendar.
+booked: []

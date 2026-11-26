@@ -1,0 +1,71 @@
+# ---------------------------------------------------------------------------
+# agent.yaml - Inbox Events AI's own knobs. `make setup` copies this to
+# config/agent.yaml; edit that copy, this example stays as a clean reference.
+#
+# The agent reads event enquiries, checks your spaces, prices the event from
+# your price list and drafts a proposal. It never sends on its own.
+# ---------------------------------------------------------------------------
+
+# This agent reads email only. It does not read a PMS or chat.
+systems_used: [email]
+
+# How an email reaches the agent (contract inbox-handoff/1, see docs/how-it-works.md).
+#   auto    - use the router's handoff folder when the router is running, else read mail
+#   handoff - read only queue/events/ in the shared folder
+#   imap    - read the mailboxes below yourself and run the gate
+intake:
+  mode: auto
+  gate_confidence: 0.80      # imap mode: the gate must be at least this sure the email is ours
+
+handoff:
+  dir: ../inbox-handoff      # shared folder; a relative path starts at this repo's root
+  router_stale_minutes: 15
+  agent_stale_minutes: 60
+  claim_timeout_minutes: 30
+  ttl_hours: 4
+  max_hops: 2
+  retention_days: 30
+
+# The mailboxes this agent reads. An empty env_prefix uses EMAIL_ADDRESS, EMAIL_PASSWORD,
+# IMAP_HOST ... from .env. A prefix of SALES_ uses SALES_EMAIL_PASSWORD and so on.
+mailboxes:
+  - name: events
+    address: events@example.com
+    env_prefix: ""
+
+# Sender domains whose machine mail is never ignored by the prefilter.
+ota:
+  sender_domains: [booking.com, expedia.com]
+
+# Guest-facing sends are locked to `draft` in this pack. `send` is refused at start-up.
+autonomy:
+  reply_to_guest: draft
+
+events:
+  max_auto_guests: 250       # more guests than this: a person decides
+  min_confidence: 0.80       # extract confidence under this: a person decides
+  budget_gap_pct: 20         # budget below the total by more than this percent: a person decides
+  offer_site_visit: true
+  site_visit_count: 3
+  site_visit_min_days_ahead: 2
+  hold_days: 7               # length of a proposed hold
+  quote_valid_days: 14
+  default_band: high         # season band used when the email gives no date
+  tax_rate: 0.0              # 0 = prices are shown without tax; 0.08 adds an 8 percent tax line
+  # Layout used when the email names none.
+  default_layout:
+    wedding: banquet
+    private: banquet
+    large_threshold: 30      # meetings and conferences above this use theater, else boardroom
+  # Files attached to every proposal email when they exist (paths from the repo root).
+  attachments: []            # for example: [knowledge/brochure.pdf, knowledge/menus.pdf]
+  # Words that count as a discount ask, on top of the model's own flag.
+  discount_keywords: [discount, "better price", "cheaper", "reduce the price", "best price", "price match", waive]
+
+poll_seconds: 300
+
+# Every recurring job. `make schedule ARGS="--all"` prints one snippet per job.
+schedule:
+  main:
+    command: "tools/run.py --once"
+    cadence: "*/5 * * * *"   # every 5 minutes

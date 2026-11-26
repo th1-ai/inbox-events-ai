@@ -1,0 +1,64 @@
+{
+  "contract": "inbox-handoff/1",
+  "handoff_id": "ho_ce435e70d8983cfc_1",
+  "dedup_key": "ce435e70d8983cfc",
+  "hop": 1,
+  "status": "queued",
+  "created_at": "2027-01-11T09:40:00Z",
+  "updated_at": "2027-01-11T09:40:00Z",
+  "expires_at": "2099-01-01T00:00:00Z",
+  "attempts": 0,
+  "mailbox": {
+    "name": "events",
+    "address": "events@example.com"
+  },
+  "email": {
+    "message_id_header": "<evt-02-meeting-two-rooms@mail.example.com>",
+    "thread_id": "<evt-02-meeting-two-rooms@mail.example.com>",
+    "in_reply_to": "",
+    "references": "",
+    "from_email": "jonas.reyes@example.com",
+    "from_name": "Jonas Reyes",
+    "to": [
+      "events@example.com"
+    ],
+    "cc": [],
+    "subject": "Two meeting rooms, 16-17 March",
+    "received_at": "2027-01-11T09:40:00Z",
+    "language": "en",
+    "body_text": "Hi team,\n\nWe need two meeting rooms for 16 and 17 March 2027, classroom layout for 18 people. We would like the day delegate package and a projector and screen. The agenda is attached.\n\nBest,\nJonas Reyes\nReyes Consulting\n",
+    "auto_submitted": false,
+    "attachments": [
+      {
+        "filename": "agenda.txt",
+        "content_type": "text/plain",
+        "size_bytes": 59,
+        "sha256": "acd725d769dcb04f1cbf6858e6178a7871ed0fd707ef1b2c398756ee75a50a7a",
+        "path": "attachments/ce435e70d8983cfc/agenda.txt"
+      }
+    ]
+  },
+  "route": {
+    "agent": "events",
+    "intent": "event_meeting",
+    "confidence": 0.95,
+    "needs_person": false,
+    "reasons": [],
+    "decided_by": "llm",
+    "rule": "",
+    "secondary_intents": [],
+    "facts": {},
+    "reservation_ref": "",
+    "quote_id": "",
+    "tried_agents": []
+  },
+  "history": [
+    {
+      "at": "2027-01-11T09:40:00Z",
+      "by": "inbox-router-ai",
+      "status": "queued",
+      "note": "llm: event_meeting 0.95 -> events"
+    }
+  ],
+  "result": null
+}

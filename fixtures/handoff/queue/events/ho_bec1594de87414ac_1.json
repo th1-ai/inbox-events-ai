@@ -1,0 +1,56 @@
+{
+  "contract": "inbox-handoff/1",
+  "handoff_id": "ho_bec1594de87414ac_1",
+  "dedup_key": "bec1594de87414ac",
+  "hop": 1,
+  "status": "queued",
+  "created_at": "2027-01-11T08:12:00Z",
+  "updated_at": "2027-01-11T08:12:00Z",
+  "expires_at": "2099-01-01T00:00:00Z",
+  "attempts": 0,
+  "mailbox": {
+    "name": "events",
+    "address": "events@example.com"
+  },
+  "email": {
+    "message_id_header": "<evt-01-wedding-taken-date@mail.example.com>",
+    "thread_id": "<evt-01-wedding-taken-date@mail.example.com>",
+    "in_reply_to": "",
+    "references": "",
+    "from_email": "maya.lindgren@example.com",
+    "from_name": "Maya Lindgren",
+    "to": [
+      "events@example.com"
+    ],
+    "cc": [],
+    "subject": "Wedding enquiry for Saturday 12 June 2027",
+    "received_at": "2027-01-11T08:12:00Z",
+    "language": "en",
+    "body_text": "Hello,\n\nMy fiancé and I are planning our wedding for Saturday 12 June 2027 and your ballroom looks perfect. We expect about 120 guests for a seated dinner. We would like a canape reception first, a three-course dinner, an open bar, flowers on the tables and a DJ for the evening.\n\nOur budget is around $25,000. Could you send a proposal and tell us if the date is free?\n\nThank you,\nMaya Lindgren\n",
+    "auto_submitted": false,
+    "attachments": []
+  },
+  "route": {
+    "agent": "events",
+    "intent": "event_wedding",
+    "confidence": 0.97,
+    "needs_person": false,
+    "reasons": [],
+    "decided_by": "llm",
+    "rule": "",
+    "secondary_intents": [],
+    "facts": {},
+    "reservation_ref": "",
+    "quote_id": "",
+    "tried_agents": []
+  },
+  "history": [
+    {
+      "at": "2027-01-11T08:12:00Z",
+      "by": "inbox-router-ai",
+      "status": "queued",
+      "note": "llm: event_wedding 0.97 -> events"
+    }
+  ],
+  "result": null
+}

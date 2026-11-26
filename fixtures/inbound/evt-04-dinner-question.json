@@ -1,0 +1,20 @@
+{
+  "id": "evt-04-dinner-question",
+  "thread_id": "<evt-04-dinner-question@mail.example.com>",
+  "message_id": "<evt-04-dinner-question@mail.example.com>",
+  "references": "<evt-01-wedding-taken-date@mail.example.com> <proposal-reply-1@mail.example.com>",
+  "to": [
+    "events@example.com"
+  ],
+  "cc": [],
+  "mailbox": "events",
+  "language": "en",
+  "headers": {
+    "In-Reply-To": "<proposal-reply-1@mail.example.com>"
+  },
+  "from": "maya.lindgren@example.com",
+  "from_name": "Maya Lindgren",
+  "subject": "Re: Wedding enquiry for Saturday 12 June 2027",
+  "received_at": "2027-01-12T07:30:00Z",
+  "body": "Thank you for the proposal. Is the plated dinner gluten free? My mother cannot eat gluten.\n\nMaya\n"
+}

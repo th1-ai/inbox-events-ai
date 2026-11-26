@@ -1,0 +1,28 @@
+{
+  "event_type": "wedding",
+  "date": "",
+  "month": "",
+  "weekday": "",
+  "days": 1,
+  "guests": 0,
+  "layout": "",
+  "space_count": 1,
+  "spaces_wanted": [],
+  "menus": {
+    "ceremony": "",
+    "dinner": "",
+    "day_delegate": "",
+    "drinks": ""
+  },
+  "extras": [],
+  "rooms_needed": 0,
+  "budget": 0,
+  "questions": [
+    "Is the plated dinner gluten free?"
+  ],
+  "discount_request": false,
+  "wants_to_proceed": false,
+  "change_request": false,
+  "language": "en",
+  "confidence": 0.96
+}

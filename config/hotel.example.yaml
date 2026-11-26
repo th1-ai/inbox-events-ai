@@ -1,0 +1,61 @@
+# ---------------------------------------------------------------------------
+# hotel.yaml - who you are, what you are connected to, and how careful to be.
+#
+# `make setup` copies this file to config/hotel.yaml. Edit THAT one; this
+# example stays as a clean reference. Any value can pull from the environment
+# with ${VAR} or ${VAR:-default}, so secrets stay in .env.
+# ---------------------------------------------------------------------------
+
+hotel:
+  name: "The Marlow House"
+  legal_name: "Marlow House Hospitality LLC"
+  timezone: "America/New_York"
+  currency: "USD"
+  languages: [en, es]                   # first one is the default when undetectable
+  rooms: 120
+  address: "1 Example Avenue, Springfield, NY 10001, USA"
+  website: "https://example.com"
+  phone: "+1 555 0100"
+  email: "events@example.com"
+
+contacts:
+  manager:
+    name: "Events manager"
+    email: "events-manager@example.com"
+    whatsapp: ""
+  escalation_email: "events-manager@example.com"
+
+systems:
+  pms:
+    adapter: mock            # this agent does not read a PMS
+  email:
+    adapter: mock            # mock | imap | gmail. imap works with any mail provider.
+    mailbox: "events@example.com"
+    signature_file: knowledge/signature.md
+  messaging:
+    adapter: mock
+  sheets:
+    adapter: csv
+
+# shadow: draft and queue, send nothing. live: approved drafts can be sent. Start in shadow.
+mode: shadow
+
+llm:
+  provider: interactive      # mock | interactive | claude-code | anthropic
+  model: claude-opus-5
+  effort: medium
+  max_tokens: 4000
+
+review:
+  require_approval_for:      # send_email must stay in this list (the pack refuses to start without it)
+    - send_email
+    - send_message
+    - pms_write
+    - payment
+    - publish
+  auto_approve_after_days: null
+  digest_hour: 8
+
+privacy:
+  redact_cards: true
+  retention_days: 365

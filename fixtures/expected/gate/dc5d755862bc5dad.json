@@ -1,0 +1,9 @@
+{
+  "is_mine": true,
+  "intent": "thread_reply",
+  "confidence": 0.9,
+  "needs_person": false,
+  "reasons": [
+    "follow-up question in the wedding thread"
+  ]
+}

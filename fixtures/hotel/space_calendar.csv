@@ -1,0 +1,4 @@
+date,space_id,status,label,hold_until
+2027-06-12,ballroom,booked,Private wedding,
+2027-06-05,ballroom,held,Corporate dinner (hold has lapsed),2027-01-05
+2027-06-19,ballroom,held,Anniversary dinner,2027-06-01

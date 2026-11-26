@@ -1,0 +1,18 @@
+{
+  "id": "evt-01-wedding-taken-date",
+  "thread_id": "<evt-01-wedding-taken-date@mail.example.com>",
+  "message_id": "<evt-01-wedding-taken-date@mail.example.com>",
+  "references": "",
+  "to": [
+    "events@example.com"
+  ],
+  "cc": [],
+  "mailbox": "events",
+  "language": "en",
+  "headers": {},
+  "from": "maya.lindgren@example.com",
+  "from_name": "Maya Lindgren",
+  "subject": "Wedding enquiry for Saturday 12 June 2027",
+  "received_at": "2027-01-11T08:12:00Z",
+  "body": "Hello,\n\nMy fiancé and I are planning our wedding for Saturday 12 June 2027 and your ballroom looks perfect. We expect about 120 guests for a seated dinner. We would like a canape reception first, a three-course dinner, an open bar, flowers on the tables and a DJ for the evening.\n\nOur budget is around $25,000. Could you send a proposal and tell us if the date is free?\n\nThank you,\nMaya Lindgren\n"
+}

@@ -1,0 +1,27 @@
+{
+  "id": "evt-02-meeting-two-rooms",
+  "thread_id": "<evt-02-meeting-two-rooms@mail.example.com>",
+  "message_id": "<evt-02-meeting-two-rooms@mail.example.com>",
+  "references": "",
+  "to": [
+    "events@example.com"
+  ],
+  "cc": [],
+  "mailbox": "events",
+  "language": "en",
+  "headers": {},
+  "from": "jonas.reyes@example.com",
+  "from_name": "Jonas Reyes",
+  "subject": "Two meeting rooms, 16-17 March",
+  "received_at": "2027-01-11T09:40:00Z",
+  "attachments": [
+    {
+      "filename": "agenda.txt",
+      "content_type": "text/plain",
+      "size_bytes": 112,
+      "sha256": "",
+      "path": ""
+    }
+  ],
+  "body": "Hi team,\n\nWe need two meeting rooms for 16 and 17 March 2027, classroom layout for 18 people. We would like the day delegate package and a projector and screen. The agenda is attached.\n\nBest,\nJonas Reyes\nReyes Consulting\n"
+}

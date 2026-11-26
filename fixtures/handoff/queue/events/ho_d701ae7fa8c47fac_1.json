@@ -1,0 +1,56 @@
+{
+  "contract": "inbox-handoff/1",
+  "handoff_id": "ho_d701ae7fa8c47fac_1",
+  "dedup_key": "d701ae7fa8c47fac",
+  "hop": 1,
+  "status": "queued",
+  "created_at": "2027-01-11T10:05:00Z",
+  "updated_at": "2027-01-11T10:05:00Z",
+  "expires_at": "2099-01-01T00:00:00Z",
+  "attempts": 0,
+  "mailbox": {
+    "name": "events",
+    "address": "events@example.com"
+  },
+  "email": {
+    "message_id_header": "<evt-03-gala-300@mail.example.com>",
+    "thread_id": "<evt-03-gala-300@mail.example.com>",
+    "in_reply_to": "",
+    "references": "",
+    "from_email": "priyanka.shah@example.com",
+    "from_name": "Priyanka Shah",
+    "to": [
+      "events@example.com"
+    ],
+    "cc": [],
+    "subject": "Foundation gala, 300 guests, 16 October",
+    "received_at": "2027-01-11T10:05:00Z",
+    "language": "en",
+    "body_text": "Good morning,\n\nOur foundation hosts an annual gala and this year we expect 300 guests for a seated dinner on Saturday 16 October 2027. Do you have a space for us? We would also need a stage and sound.\n\nPriyanka Shah\n",
+    "auto_submitted": false,
+    "attachments": []
+  },
+  "route": {
+    "agent": "events",
+    "intent": "event_other",
+    "confidence": 0.92,
+    "needs_person": false,
+    "reasons": [],
+    "decided_by": "llm",
+    "rule": "",
+    "secondary_intents": [],
+    "facts": {},
+    "reservation_ref": "",
+    "quote_id": "",
+    "tried_agents": []
+  },
+  "history": [
+    {
+      "at": "2027-01-11T10:05:00Z",
+      "by": "inbox-router-ai",
+      "status": "queued",
+      "note": "llm: event_other 0.92 -> events"
+    }
+  ],
+  "result": null
+}

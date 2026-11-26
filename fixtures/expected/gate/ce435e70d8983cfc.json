@@ -1,0 +1,9 @@
+{
+  "is_mine": true,
+  "intent": "event_meeting",
+  "confidence": 0.95,
+  "needs_person": false,
+  "reasons": [
+    "two meeting rooms in March"
+  ]
+}

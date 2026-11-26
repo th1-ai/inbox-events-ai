@@ -1,0 +1,9 @@
+{
+  "is_mine": true,
+  "intent": "event_wedding",
+  "confidence": 0.97,
+  "needs_person": false,
+  "reasons": [
+    "wedding enquiry with a date"
+  ]
+}

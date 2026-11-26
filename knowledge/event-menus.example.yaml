@@ -1,0 +1,37 @@
+# Your menus. Prices are per person, in the hotel currency, by season band.
+#   kind        ceremony | dinner | day_delegate | drinks
+#   per_day     true = billed per person for every event day (day-delegate rates)
+#   default_for event types that get this menu when the guest names none
+#   notes       the ONLY source the agent uses to answer dietary questions
+menus:
+  - id: garden_reception
+    kind: ceremony
+    name: "Ceremony reception: sparkling water, lemonade and canapes"
+    price_per_person_low: 24
+    price_per_person_high: 28
+    min_guests: 20
+    notes: "Canapes are vegetarian or fish. Nut-free on request."
+  - id: plated_dinner
+    kind: dinner
+    name: "Three-course plated dinner"
+    price_per_person_low: 85
+    price_per_person_high: 105
+    min_guests: 30
+    default_for: [wedding, private]
+    notes: "Gluten-free dinner: the kitchen prepares a separate plate for each guest who asks, with 7 days notice. Vegetarian and vegan plates are available on request. Nut allergies are handled in a separate prep area but the kitchen cannot promise a nut-free building."
+  - id: day_delegate
+    kind: day_delegate
+    name: "Day delegate package: coffee breaks, working lunch, water and mints"
+    price_per_person_low: 62
+    price_per_person_high: 74
+    min_guests: 8
+    per_day: true
+    default_for: [meeting, conference]
+    notes: "The working lunch has a vegetarian option every day. Gluten-free and dairy-free lunches with 3 days notice."
+  - id: open_bar
+    kind: drinks
+    name: "Open bar, three hours: house wine, beer and soft drinks"
+    price_per_person_low: 48
+    price_per_person_high: 58
+    min_guests: 30
+    notes: "Spirits are not included. A cash bar can be added."

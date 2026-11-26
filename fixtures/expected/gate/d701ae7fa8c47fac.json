@@ -1,0 +1,9 @@
+{
+  "is_mine": true,
+  "intent": "event_other",
+  "confidence": 0.92,
+  "needs_person": false,
+  "reasons": [
+    "gala for 300 guests"
+  ]
+}

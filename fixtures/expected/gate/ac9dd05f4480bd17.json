@@ -1,0 +1,9 @@
+{
+  "is_mine": false,
+  "intent": "other",
+  "confidence": 0.96,
+  "needs_person": false,
+  "reasons": [
+    "a room booking for a stay, not an event"
+  ]
+}

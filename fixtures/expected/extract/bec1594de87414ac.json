@@ -1,0 +1,31 @@
+{
+  "event_type": "wedding",
+  "date": "2027-06-12",
+  "month": "",
+  "weekday": "",
+  "days": 1,
+  "guests": 120,
+  "layout": "banquet",
+  "space_count": 1,
+  "spaces_wanted": [],
+  "menus": {
+    "ceremony": "yes",
+    "dinner": "yes",
+    "day_delegate": "",
+    "drinks": "yes"
+  },
+  "extras": [
+    "flowers",
+    "DJ"
+  ],
+  "rooms_needed": 0,
+  "budget": 25000,
+  "questions": [
+    "Is the date free?"
+  ],
+  "discount_request": false,
+  "wants_to_proceed": false,
+  "change_request": false,
+  "language": "en",
+  "confidence": 0.95
+}

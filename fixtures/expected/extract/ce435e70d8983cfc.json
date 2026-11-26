@@ -1,0 +1,29 @@
+{
+  "event_type": "meeting",
+  "date": "2027-03-16",
+  "month": "",
+  "weekday": "",
+  "days": 2,
+  "guests": 18,
+  "layout": "classroom",
+  "space_count": 2,
+  "spaces_wanted": [],
+  "menus": {
+    "ceremony": "",
+    "dinner": "",
+    "day_delegate": "yes",
+    "drinks": ""
+  },
+  "extras": [
+    "projector",
+    "screen"
+  ],
+  "rooms_needed": 0,
+  "budget": 0,
+  "questions": [],
+  "discount_request": false,
+  "wants_to_proceed": false,
+  "change_request": false,
+  "language": "en",
+  "confidence": 0.93
+}

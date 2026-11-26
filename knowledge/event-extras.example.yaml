@@ -1,0 +1,23 @@
+# Extras you can price. pricing: flat (once per event) | per_day | per_person.
+# keywords: words in an enquiry that mean this extra (lower case).
+extras:
+  - id: av_package
+    name: "AV package: projector, screen, microphone, sound"
+    pricing: per_day
+    price: 450
+    keywords: [av, audio, projector, screen, microphone, sound, a/v]
+  - id: flowers
+    name: "Centerpiece flowers, one per table"
+    pricing: flat
+    price: 900
+    keywords: [flowers, floral, centerpiece, centrepiece]
+  - id: dj_music
+    name: "DJ and dance-floor sound, four hours"
+    pricing: flat
+    price: 1100
+    keywords: [dj, music, band, dance]
+  - id: chair_covers
+    name: "Chair covers and sashes"
+    pricing: per_person
+    price: 6
+    keywords: [chair covers, sashes, chair cover]

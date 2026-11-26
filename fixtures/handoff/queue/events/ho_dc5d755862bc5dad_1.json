@@ -1,0 +1,56 @@
+{
+  "contract": "inbox-handoff/1",
+  "handoff_id": "ho_dc5d755862bc5dad_1",
+  "dedup_key": "dc5d755862bc5dad",
+  "hop": 1,
+  "status": "queued",
+  "created_at": "2027-01-12T07:30:00Z",
+  "updated_at": "2027-01-12T07:30:00Z",
+  "expires_at": "2099-01-01T00:00:00Z",
+  "attempts": 0,
+  "mailbox": {
+    "name": "events",
+    "address": "events@example.com"
+  },
+  "email": {
+    "message_id_header": "<evt-04-dinner-question@mail.example.com>",
+    "thread_id": "<evt-04-dinner-question@mail.example.com>",
+    "in_reply_to": "<proposal-reply-1@mail.example.com>",
+    "references": "<evt-01-wedding-taken-date@mail.example.com> <proposal-reply-1@mail.example.com>",
+    "from_email": "maya.lindgren@example.com",
+    "from_name": "Maya Lindgren",
+    "to": [
+      "events@example.com"
+    ],
+    "cc": [],
+    "subject": "Re: Wedding enquiry for Saturday 12 June 2027",
+    "received_at": "2027-01-12T07:30:00Z",
+    "language": "en",
+    "body_text": "Thank you for the proposal. Is the plated dinner gluten free? My mother cannot eat gluten.\n\nMaya\n",
+    "auto_submitted": false,
+    "attachments": []
+  },
+  "route": {
+    "agent": "events",
+    "intent": "thread_reply",
+    "confidence": 0.9,
+    "needs_person": false,
+    "reasons": [],
+    "decided_by": "llm",
+    "rule": "",
+    "secondary_intents": [],
+    "facts": {},
+    "reservation_ref": "",
+    "quote_id": "",
+    "tried_agents": []
+  },
+  "history": [
+    {
+      "at": "2027-01-12T07:30:00Z",
+      "by": "inbox-router-ai",
+      "status": "queued",
+      "note": "llm: thread_reply 0.9 -> events"
+    }
+  ],
+  "result": null
+}

@@ -1,0 +1,20 @@
+{
+  "id": "evt-05-out-of-office",
+  "thread_id": "<evt-05-out-of-office@mail.example.com>",
+  "message_id": "<evt-05-out-of-office@mail.example.com>",
+  "references": "",
+  "to": [
+    "events@example.com"
+  ],
+  "cc": [],
+  "mailbox": "events",
+  "language": "en",
+  "headers": {
+    "Auto-Submitted": "auto-replied"
+  },
+  "from": "jonas.reyes@example.com",
+  "from_name": "Jonas Reyes",
+  "subject": "Out of office: Re: Two meeting rooms, 16-17 March",
+  "received_at": "2027-01-12T08:00:00Z",
+  "body": "I am out of the office until 20 January and will reply when I am back.\n"
+}

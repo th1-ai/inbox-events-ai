@@ -1,0 +1,18 @@
+{
+  "id": "evt-06-room-booking",
+  "thread_id": "<evt-06-room-booking@mail.example.com>",
+  "message_id": "<evt-06-room-booking@mail.example.com>",
+  "references": "",
+  "to": [
+    "events@example.com"
+  ],
+  "cc": [],
+  "mailbox": "events",
+  "language": "en",
+  "headers": {},
+  "from": "sam.ortiz@example.com",
+  "from_name": "Sam Ortiz",
+  "subject": "Two nights in April, double room",
+  "received_at": "2027-01-12T08:20:00Z",
+  "body": "Hello, do you have a double room for 9 to 11 April 2027? What is the rate with breakfast?\n\nSam Ortiz\n"
+}

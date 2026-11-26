@@ -1,0 +1,18 @@
+{
+  "id": "evt-03-gala-300",
+  "thread_id": "<evt-03-gala-300@mail.example.com>",
+  "message_id": "<evt-03-gala-300@mail.example.com>",
+  "references": "",
+  "to": [
+    "events@example.com"
+  ],
+  "cc": [],
+  "mailbox": "events",
+  "language": "en",
+  "headers": {},
+  "from": "priyanka.shah@example.com",
+  "from_name": "Priyanka Shah",
+  "subject": "Foundation gala, 300 guests, 16 October",
+  "received_at": "2027-01-11T10:05:00Z",
+  "body": "Good morning,\n\nOur foundation hosts an annual gala and this year we expect 300 guests for a seated dinner on Saturday 16 October 2027. Do you have a space for us? We would also need a stage and sound.\n\nPriyanka Shah\n"
+}

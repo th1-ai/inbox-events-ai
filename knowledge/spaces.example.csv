@@ -1,0 +1,4 @@
+space_id,name,cap_theater,cap_classroom,cap_banquet,cap_cocktail,cap_boardroom,cap_ushape,hire_low,hire_high,uplift_wedding_saturday
+ballroom,Marlow Ballroom,260,140,160,220,40,60,3000,4500,1500
+terrace,The Terrace Room,80,40,60,100,24,30,1200,1800,600
+library,The Library Room,30,20,24,40,14,16,400,600,0
